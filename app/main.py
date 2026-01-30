@@ -378,5 +378,7 @@ app = create_app()
 if __name__ == "__main__":
     import uvicorn
 
+import utils.transport
+import utils.session
     port = int(os.getenv("PORT", get_settings().api_port))
     uvicorn.run(app, host="0.0.0.0", port=port)
